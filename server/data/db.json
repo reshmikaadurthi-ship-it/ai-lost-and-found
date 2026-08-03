@@ -1,0 +1,123 @@
+{
+  "items": [
+    {
+      "id": "lost-101",
+      "type": "lost",
+      "title": "iPhone 15 Pro - Midnight Dark Blue",
+      "category": "Electronics",
+      "brand": "Apple",
+      "color": "Blue",
+      "location": "Central Metro Station Terminal 3",
+      "date": "2026-08-01",
+      "description": "Lost my iPhone 15 Pro in matte dark blue. Has a slight scratch on the top left corner bezel.",
+      "secretDetail": "Lock screen is a wallpaper of a Golden Retriever dog wearing space goggles. Serial ends in 8892.",
+      "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "iPhone",
+        "Apple",
+        "Blue",
+        "Electronics"
+      ],
+      "contactName": "Alex Rivera",
+      "contactEmail": "alex.rivera@example.com",
+      "status": "Active"
+    },
+    {
+      "id": "lost-102",
+      "type": "lost",
+      "title": "Vintage Brown Leather Wallet",
+      "category": "Wallet & Bags",
+      "brand": "Fossil",
+      "color": "Brown",
+      "location": "Downtown City Park near Fountain",
+      "date": "2026-08-02",
+      "description": "Bifold genuine leather wallet with brass snap closure. Contains library card & transit pass.",
+      "secretDetail": "Small embossed initials 'A.R.' inside coin pocket + vintage 1995 silver coin.",
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "Wallet",
+        "Leather",
+        "Brown"
+      ],
+      "contactName": "Marcus Vance",
+      "contactEmail": "marcus.v@example.com",
+      "status": "Active"
+    },
+    {
+      "id": "lost-103",
+      "type": "lost",
+      "title": "Golden Retriever Dog (Name: Rusty)",
+      "category": "Pets",
+      "brand": "N/A",
+      "color": "Gold",
+      "location": "Maplewood Park & Oak Street",
+      "date": "2026-08-02",
+      "description": "Friendly 2-year-old Golden Retriever. Responds to Rusty. Wearing red collar.",
+      "secretDetail": "Microchipped ID #9820003412. Has heart-shaped white fur patch on chest.",
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "Pet",
+        "Golden Retriever",
+        "Dog"
+      ],
+      "contactName": "Sarah Jenkins",
+      "contactEmail": "sarah.j@example.com",
+      "status": "Active"
+    },
+    {
+      "id": "found-201",
+      "type": "found",
+      "title": "Dark Blue iPhone found on Metro Bench",
+      "category": "Electronics",
+      "brand": "Apple",
+      "color": "Blue",
+      "location": "Central Metro Station Terminal 3 Escalator",
+      "date": "2026-08-01",
+      "description": "Found a blue iPhone lying on bench near platform escalator. Powered on but locked.",
+      "verificationQuestion": "What is the wallpaper background image on the lock screen?",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "iPhone",
+        "Blue",
+        "Electronics"
+      ],
+      "finderName": "Officer Miller",
+      "finderContact": "transit.security@metro.gov",
+      "status": "Active"
+    },
+    {
+      "id": "found-202",
+      "type": "found",
+      "title": "Brown Genuine Leather Wallet near Park Fountain",
+      "category": "Wallet & Bags",
+      "brand": "Fossil",
+      "color": "Brown",
+      "location": "Downtown City Park near Fountain",
+      "date": "2026-08-02",
+      "description": "Spotted under oak bench by water fountain. Has cards and cash inside intact.",
+      "verificationQuestion": "What initials are embossed inside coin pocket or what vintage item is inside?",
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80",
+      "tags": [
+        "Wallet",
+        "Leather",
+        "Brown"
+      ],
+      "finderName": "Elena Rostova",
+      "finderContact": "elena.r@example.com",
+      "status": "Active"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-101",
+      "foundItemId": "found-201",
+      "lostItemId": "lost-101",
+      "claimantName": "Alex Rivera",
+      "claimantEmail": "alex.rivera@example.com",
+      "proofAnswer": "Lock screen wallpaper is my retriever dog wearing space goggles. Serial ends in 8892.",
+      "submittedAt": "2026-08-02T10:15:00Z",
+      "status": "Pending Review",
+      "verificationScore": 95
+    }
+  ]
+}
